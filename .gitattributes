@@ -1,1 +1,22 @@
+"Midterm exam/mle_mm.csv" filter=lfs diff=lfs merge=lfs -text
+"Midterm exam/mle_mm.xlsx" filter=lfs diff=lfs merge=lfs -text
 Week_4/ASC_cg_export.tsv filter=lfs diff=lfs merge=lfs -text
+Week_7/data/AAA10Y.csv filter=lfs diff=lfs merge=lfs -text
+Week_7/data/AMZN.csv filter=lfs diff=lfs merge=lfs -text
+Week_7/data/BJRI.csv filter=lfs diff=lfs merge=lfs -text
+Week_7/data/BTC-USD.csv filter=lfs diff=lfs merge=lfs -text
+Week_7/data/BUX.csv filter=lfs diff=lfs merge=lfs -text
+Week_7/data/DEXJPUS.csv filter=lfs diff=lfs merge=lfs -text
+Week_7/data/ETH-USD.csv filter=lfs diff=lfs merge=lfs -text
+Week_7/data/EXR.D.USD.EUR.SP00.A.csv filter=lfs diff=lfs merge=lfs -text
+Week_7/data/GOLDPMGBD228NLBM.csv filter=lfs diff=lfs merge=lfs -text
+Week_7/data/ICERATES1100USD1Y.csv filter=lfs diff=lfs merge=lfs -text
+Week_7/data/OTP.csv filter=lfs diff=lfs merge=lfs -text
+Week_7/data/PAYEMS.csv filter=lfs diff=lfs merge=lfs -text
+Week_7/data/PAYNSA.csv filter=lfs diff=lfs merge=lfs -text
+Week_7/data/RICHTER.csv filter=lfs diff=lfs merge=lfs -text
+Week_7/data/SP500.csv filter=lfs diff=lfs merge=lfs -text
+Week_7/data/TSLA.csv filter=lfs diff=lfs merge=lfs -text
+Week_7/data/WILLRESIPR.csv filter=lfs diff=lfs merge=lfs -text
+Week_7/data/WMT.csv filter=lfs diff=lfs merge=lfs -text
+Week_7/data/deviza-EUR-2000-01-01-2019-10-01.csv filter=lfs diff=lfs merge=lfs -text
